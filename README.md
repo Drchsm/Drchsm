@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Hendrich Capalaran 👋</h1>
-<p align="center"><i>A passionate AI Automation Specialist and Developer</i></p>
+<p align="center"><i>A passionate AI Automation Specialist and AI Developer</i></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C7B7&center=true&vCenter=true&width=500&lines=AI+automation+workflows;AI+developer" alt="Typing SVG" />
